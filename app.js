@@ -54,7 +54,7 @@ function ejecutarOperaciones() {
 }
 
 // ======================
-// ARREGLOS Y CICLOS
+// ARREGLOS
 // ======================
 
 function recorrerConFor(arreglo) {
@@ -86,7 +86,7 @@ function filtrarNumerosMayores(arreglo, limite) {
 }
 
 // ======================
-// OBJETOS (LECCIÓN 5)
+// OBJETOS
 // ======================
 
 // Objeto simple
